@@ -1,5 +1,5 @@
 ### read_clim    
-The **read_clim** function will read **_RHESSys formatted_** climate files (i.e. the .tmin, .tmax, .rain, etc... files) into one R object. When a prefix name common to several climate files is supplied, it will read in all climate files that have that same prefix (i.e. w8_daily.rain, w8_daily.tmax, w8_daily.tmin, w8_daily.daytime_rain_duration, etc...). For example, to read in all climate files beginning with the prefix _w8_daily_ into a new R object named _W8allClim_:       
+The **read_clim** function will read **_RHESSys formatted_** timeseries climate files (i.e. the .tmin, .tmax, .rain, etc... files) into one R object. When a prefix name common to several climate files is supplied, it will read in all climate files that have that same prefix (i.e. w8_daily.rain, w8_daily.tmax, w8_daily.tmin, w8_daily.daytime_rain_duration, etc...). For example, to read in all climate files beginning with the prefix _w8_daily_ into a new R object named _W8allClim_:       
 
     W8allClim = read_clim("w8_daily")    
 
