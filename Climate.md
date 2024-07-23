@@ -7,6 +7,8 @@ If the file suffix (extension) is also included, then only that particular time 
 
     W8rain = read_clim("w8_daily.rain")    
 
+* (Requires the R package xfun - you may need to load this library: library(xfun).    
+(the read_clim command uses the file_ext() function to manipulate filename extensions)
 * Works for any _daily_ input    
 * prefix supplied will return all matching data   
 * including suffix (extension) returns just that time series (e.g. 'site.rain' only return the precipitation time series)
