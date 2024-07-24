@@ -57,7 +57,7 @@ stratum = c("../defs/veg_blueoak.def, ../defs/veg_liveoak.def, ../defs/veg_sageb
 basestations = "../clim/ClimateStation_base"    
 )    
 
-## TecFile    
+## [TecFile](https://github.com/RHESSys/RHESSys/wiki/Temporal-Event-Control-File-%28TEC-file%29)
 ### Standard    
 #### IOin_tec_std    
 Use the [IOin_tec_std](https://github.com/RHESSys/RHESSysIOinR/blob/main/R/IOin_tec_std.R) input function to construct a dataframe of standard DAILY tec events, including start, grow start, and output state
