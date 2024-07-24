@@ -2,6 +2,8 @@
 
 1. [Worldfile Header](#worldfle-header)    
 2. [TecFile](#tecfile) (Temporal Event Control File)    
+        [Standard Daily](#standard)    
+        [All options](#all-options)    
 
 
 
@@ -56,7 +58,8 @@ basestations = "../clim/ClimateStation_base"
 )    
 
 ## TecFile    
-### IOin_tec_std    
+### Standard    
+#### IOin_tec_std    
 Use the [IOin_tec_std](https://github.com/RHESSys/RHESSysIOinR/blob/main/R/IOin_tec_std.R) input function to construct a dataframe of standard DAILY tec events, including start, grow start, and output state
 
 |Argument|Entry|    
@@ -94,8 +97,8 @@ The TecFile will not have a header - it consist only of the date (in the standar
 1980 10 1 2 print_growth_daily_on    
 2180 9 30 1 output_current_state    
 
-
-### IOin_tec_all_options     
+### All options
+#### IOin_tec_all_options     
 Use the [IOin_tec_all_options](https://github.com/RHESSys/RHESSysIOinR/blob/main/R/IOin_tec_all_options.R) function to generate results other than standard daily results (i.e. monthly, yearly, redefine).    
 Generic input function to construct a dataframe for ALL possible RHESSys temporal event control (TEC) commands (except csv commands). The function is flexible, allowing the user to construct complex tec files. However, due to the number of potential combinations of tec events, there are few checks on appropriateness of tec event sequences (for example, turning off a tec event before it is turned on). Full list of tec commands in RHESSys is available at init/construct_tec.c
 
