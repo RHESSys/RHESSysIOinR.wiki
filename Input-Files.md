@@ -13,7 +13,7 @@ stratum = c("../defs/veg_X.def", "../defs/veg_X.def", "../defs/veg_X.def")
 **Develop branch of code** - enclose full string list in quotation marks, i.e.    
 stratum = c("../defs/veg_X.def, ../defs/veg_X.def, ../defs/veg_X.def")    
 
-When creating a Header file with IOin_hdr, the concatenate c() function must be used to create a character vector when multiple definition files for a level (i.e. multiple soil, veg, landuse, climate stations) are included. The entire string of def files within the concatenate function must be enclosed by parentheses, and each element must be separated by commas with no spaces between elements, for example:    
+When creating a Header file with [IOin_hdr](https://github.com/RHESSys/RHESSysIOinR/blob/main/R/IOin_hdr.R), the concatenate c() function must be used to create a character vector when multiple definition files for a level (i.e. multiple soil, veg, landuse, climate stations) are included. The entire string of def files within the concatenate function must be enclosed by parentheses, and each element must be separated by commas with no spaces between elements, for example:    
 
 stratum = c("../defs/veg_Pine.def,../defs/veg_Deciduous.def,../defs/veg_Grass.def"),    
 
