@@ -7,7 +7,7 @@
 
 
 
-## Worldfile Header    
+## [Worldfile Header](https://github.com/RHESSys/RHESSys/wiki/Worldfile-Header)
 ### IOin_hdr()    
 
 * Creates a header file based on specified parameter definition files and climate basestations.    
