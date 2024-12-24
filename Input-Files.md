@@ -26,8 +26,9 @@ When creating a Header file with [IOin_hdr](https://github.com/RHESSys/RHESSysIO
 
 stratum = c("../defs/veg_Pine.def,../defs/veg_Deciduous.def,../defs/veg_Grass.def"),    
 
-⚠️ Enclose entire list of def files in parenthesis - do not put parenthesis around each def file.    
-Separate each def file by a comma - do not include spaces between elements. List a def file followed by a comma followed immediately by the next def file.    
+> [!IMPORTANT]    
+> Enclose **entire list** of def files in parenthesis - do not put parenthesis around each def file.    
+Separate each def file by a comma - do not include spaces between elements. List a def file path/name followed by a comma followed immediately by the next def file path/name.    
 
 Function options:    
 
