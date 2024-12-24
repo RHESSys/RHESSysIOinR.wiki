@@ -103,7 +103,9 @@ Use the [IOin_tec_all_options](https://github.com/RHESSys/RHESSysIOinR/blob/main
 Generic input function to construct a dataframe for ALL possible RHESSys temporal event control (TEC) commands (except csv commands). The function is flexible, allowing the user to construct complex tec files. However, due to the number of potential combinations of tec events, there are few checks on appropriateness of tec event sequences (for example, turning off a tec event before it is turned on). Full list of tec commands in RHESSys is available at init/construct_tec.c
 
 Note: All arguments accept a date or vector of dates in the format of    
-"year month day hour" e.g. c("2000 10 1 1", "2001 9 30 1").
+"year month day hour" e.g. c("2000 10 1 1", "2001 9 30 1").    
+
+
 
 |Argument|Action|    
 |-----------------|------------------------------------|
@@ -131,7 +133,8 @@ roads_on |Start processing roads
 roads_off |Stop processing roads
 output_current_state |Outputs the state of the world at a specified time    
 
-NOTE: the IOin_tec_all_options function DOES NOT automatically increase the hour by 1 for multiple events, so this must be entered.    
+> [!IMPORTANT]    
+> the **IOin_tec_all_options** function DOES NOT automatically increase the hour by 1 for multiple events, so this must be entered.    
 
 Usage:    
 Set your start and end dates as objects to use in the IOin_tec command:    
